@@ -4,7 +4,7 @@ Data Engineer en Santiago, Chile, con más de 14 años en TI.
 
 - 🔧 Databricks, Spark, Azure, Python, SQL y Control-M
 - 📊 Dashboards con Power BI
-- 🌱 Creciendo como desarrollador full stack con React
+- 🌱 Creciendo como desarrollador full stack con React.
 
 ## Contacto
 - [Portafolio](https://mdiaznicolas.github.io)
